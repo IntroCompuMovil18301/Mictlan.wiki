@@ -1,4 +1,3 @@
-# DOCUMENTACIÓN
 
 Aquí encontrara toda la documentación relacionada con el proyecto, lea atentamente cada apartado.
 
