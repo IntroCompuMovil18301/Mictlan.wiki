@@ -42,7 +42,12 @@ El logo con la M fue diseñado a partir de dos chozas, tratando de representar u
 
 ![V0 del logo](https://raw.githubusercontent.com/IntroCompuMovil18301/Mictlan/master/Wiki/images/logo%20v0.jpeg)
 
-Como se puede ver en una de las primeras versiones del logo, cada parte de la M, es una choza, se pintaron de colores distintas para detallar la forma que se quiere descartar. 
+Como se puede ver en una de las primeras versiones del logo, cada parte de la M, es una choza, se pintaron de colores distintas para detallar la forma que se quiere descartar, como parte de expandir la marca se realizo un conjunto de wallpapers en resolución FULL-HD, los cuales podrá encontrar en el siguiente enlace de mega.
+
+* [Wall Papers Mictlan](https://mega.nz/#F!7m5WXQCa!lGy9AYj7XtmqgUl3gHx0kg)
+
+![](https://raw.githubusercontent.com/IntroCompuMovil18301/Mictlan/master/Wiki/images/fondos.png)
+
 ****
 ## Informe de errores
 
