@@ -41,7 +41,7 @@ Estudiante de ingeniería de sistemas en octavo semestre, conocimientos en redes
 - **C++**
 - **Python**
 - **SQL** 
-- **Java**
+- **PyQT**
 ******* 
 * **GitHub** [amodelaweb](https://github.com/amodelaweb)!Conocimientos en .NET, HTML, PHP, C++, y SQL. Realizando énfasis en construcción de software. !
 * **E-mail** [santiago@chaustre.pw](mailto:santiago@chaustre.pw)
