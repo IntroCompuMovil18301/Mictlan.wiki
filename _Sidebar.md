@@ -1,5 +1,6 @@
 ![](https://raw.githubusercontent.com/IntroCompuMovil18301/Mictlan/master/Wiki/images/Header.png)
-* ¡Bienvenido!
-* ¿Quienes Somos?
-* Sobre el Proyecto
-* Contacto
+* [¡Bienvenido!](https://github.com/IntroCompuMovil18301/Mictlan/wiki)
+* [¿Quienes Somos?](https://github.com/IntroCompuMovil18301/Mictlan/wiki/%C2%BFQuienes-Somos%3F)
+* [Sobre el Proyecto](https://github.com/IntroCompuMovil18301/Mictlan/wiki/Informacion-del-proyecto)
+* [Documentacion](https://github.com/IntroCompuMovil18301/Mictlan/wiki/Documentacion)
+* [Contacto](https://github.com/IntroCompuMovil18301/Mictlan/wiki/Contacto)
