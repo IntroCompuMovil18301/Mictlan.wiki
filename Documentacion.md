@@ -30,3 +30,5 @@ y los usuarios básicos del sistema, el usuario **Anfitrión** y el usuario **Hu
 ## Diagrama de clases
 
 Se hizo un diagrama de clases introduciendo algunas entidades para facilitar el manejo de algunas funcionalidades tales como reservar, pagar y encontrar alojamiento, entre otras
+
+![](https://raw.githubusercontent.com/IntroCompuMovil18301/Mictlan/master/Wiki/images/clases.jpeg)
