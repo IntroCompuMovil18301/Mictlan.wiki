@@ -5,7 +5,7 @@ esta conformado por nuestras iniciales, Juanito.Ailin.Santiago.Pablo
 # MIEMBROS DEL TEAM
 Nuestro equipo de diseño y desarrolo esta conformado por estudiantes de la universidad javeriana
 ### Pablo Ariza
-![](https://i.pinimg.com/originals/8d/f6/df/8df6df5f57da18ea6b4fd3f137f8217b.jpg)
+![](https://raw.githubusercontent.com/IntroCompuMovil18301/Mictlan/master/Wiki/images/pabli2.png)
 
 Soy un estudiante de ingeniería de sistemas, actualmente cursando octavo semestre , con conocimientos de computación grafica por lo cual curso dicho énfasis, también en mi tiempo libre valoro leer y ver anime.
 
