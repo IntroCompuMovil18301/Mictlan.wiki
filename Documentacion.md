@@ -5,7 +5,7 @@ Aquí encontrara toda la documentación relacionada con el proyecto, lea atentam
 
 Para la puesta en marcha del proyecto, se hizo un levantamiento básico de requerimientos, donde se especificaron las funcionalidades básicas con las que debe contar el aplicativo móvil, todos estos requerimientos puede encontrarlos en el siguiente documento.
 
-* [Requerimientos_V1](https://github.com/IntroCompuMovil18301/Mictlan/blob/master/Documentacion/Requerimientos_V1.pdf)
+* [Requerimientos_V1](https://github.com/Introhttps://amodelaweb.github.io/Mictlan/CompuMovil18301/Mictlan/blob/master/Documentacion/Requerimientos_V1.pdf)
 
 ****
 ## Casos de uso
@@ -32,3 +32,10 @@ y los usuarios básicos del sistema, el usuario **Anfitrión** y el usuario **Hu
 Se hizo un diagrama de clases introduciendo algunas entidades para facilitar el manejo de algunas funcionalidades tales como reservar, pagar y encontrar alojamiento, entre otras
 
 ![](https://raw.githubusercontent.com/IntroCompuMovil18301/Mictlan/master/Wiki/images/clases.jpeg)
+
+****
+## Maquetas - MockUps
+
+Los mockups realizados, se encuentran de manera navegables en el siguiente enlace.
+
+[Mictlan Mockups](https://amodelaweb.github.io/Mictlan/)
